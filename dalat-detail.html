@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Tour Du Lịch Đà Lạt</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .tour-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                        url('https://vitracotour.com/wp-content/uploads/2024/02/du-lich-da-lat.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+        .timeline-item {
+            padding: 20px;
+            border-left: 2px solid #007bff;
+            position: relative;
+            margin-bottom: 20px;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 28px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #007bff;
+        }
+        .highlight-card {
+            transition: transform 0.3s;
+        }
+        .highlight-card:hover {
+            transform: translateY(-5px);
+        }
+        .card-img-top {
+            height: 300px;
+            object-fit: cover;
+            width: 100%;
+        }
+        /* Điều chỉnh kích thước ảnh cho từng section */
+        .accommodations .card-img-top {
+            height: 350px;
+        }
+        .activities .card-img-top {
+            height: 250px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-plane-departure"></i> Travel System
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#tours">Tours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#schedule">Lịch trình</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#booking">Đặt tour</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Tour Header -->
+    <header class="tour-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h1 class="display-4">Du Lịch Đà Lạt</h1>
+                    <p class="lead">Khám phá thành phố ngàn hoa trong 3 ngày 2 đêm</p>
+                    <div class="d-flex gap-3">
+                        <div><i class="fas fa-clock"></i> 3 ngày 2 đêm</div>
+                        <div><i class="fas fa-users"></i> Tối đa 15 người/đoàn</div>
+                        <div><i class="fas fa-star text-warning"></i> 4.7/5 (98 đánh giá)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Tour Overview -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h2 class="mb-4">Tổng Quan Tour</h2>
+                    <p class="lead">Tour du lịch Đà Lạt 3 ngày 2 đêm sẽ đưa quý khách khám phá thành phố mộng mơ với khí hậu mát mẻ, phong cảnh tuyệt đẹp và những điểm tham quan nổi tiếng.</p>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <h5><i class="fas fa-check-circle text-success"></i> Điểm nổi bật</h5>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check me-2"></i>Thành phố ngàn hoa</li>
+                                <li><i class="fas fa-check me-2"></i>Vườn hoa Đà Lạt</li>
+                                <li><i class="fas fa-check me-2"></i>Đồi Robin</li>
+                                <li><i class="fas fa-check me-2"></i>Chợ đêm Đà Lạt</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5><i class="fas fa-info-circle text-primary"></i> Thông tin chung</h5>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-hotel me-2"></i>Khách sạn 4 sao</li>
+                                <li><i class="fas fa-utensils me-2"></i>Ăn uống theo chương trình</li>
+                                <li><i class="fas fa-bus me-2"></i>Xe đưa đón riêng</li>
+                                <li><i class="fas fa-user-tie me-2"></i>HDV chuyên nghiệp</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 class="card-title">3,500,000 VND</h3>
+                            <p class="text-muted"><del>4,500,000 VND</del> <span class="badge bg-danger">Giảm 22%</span></p>
+                            <hr>
+                            <div class="d-grid">
+                                <a href="#booking" class="btn btn-primary btn-lg mb-3">Đặt Tour Ngay</a>
+                            </div>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-calendar-check me-2"></i>Khởi hành: Thứ 6 hàng tuần</li>
+                                <li><i class="fas fa-user-friends me-2"></i>Số chỗ còn: 8</li>
+                                <li><i class="fas fa-phone me-2"></i>Hotline: 0123.456.789</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="py-5 bg-light" id="schedule">
+        <div class="container">
+            <h2 class="text-center mb-5">Lịch Trình Chi Tiết</h2>
+            <div class="timeline">
+                <!-- Ngày 1 -->
+                <div class="timeline-item">
+                    <h4>Ngày 1: TP.HCM - ĐÀ LẠT</h4>
+                    <p class="text-muted">07:00 - 21:00</p>
+                    <ul>
+                        <li>07:00: Khởi hành từ TP.HCM</li>
+                        <li>12:00: Đến Đà Lạt, nhận phòng khách sạn</li>
+                        <li>14:00: Tham quan:
+                            <ul>
+                                <li>Quảng trường Lâm Viên</li>
+                                <li>Nhà thờ Con Gà</li>
+                                <li>Hồ Xuân Hương</li>
+                            </ul>
+                        </li>
+                        <li>18:00: Ăn tối</li>
+                        <li>19:30: Khám phá chợ đêm Đà Lạt</li>
+                    </ul>
+                </div>
+
+                <!-- Ngày 2 -->
+                <div class="timeline-item">
+                    <h4>Ngày 2: KHÁM PHÁ ĐÀ LẠT</h4>
+                    <p class="text-muted">07:00 - 21:00</p>
+                    <ul>
+                        <li>07:00: Ăn sáng tại khách sạn</li>
+                        <li>08:30: Tham quan:
+                            <ul>
+                                <li>Vườn hoa thành phố</li>
+                                <li>Đồi Robin</li>
+                                <li>Thung lũng Tình Yêu</li>
+                            </ul>
+                        </li>
+                        <li>12:00: Ăn trưa</li>
+                        <li>14:00: Tiếp tục tham quan:
+                            <ul>
+                                <li>Thiền viện Trúc Lâm</li>
+                                <li>Hồ Tuyền Lâm</li>
+                            </ul>
+                        </li>
+                        <li>18:00: Ăn tối</li>
+                        <li>20:00: Tour cà phê thưởng thức đặc sản Đà Lạt</li>
+                    </ul>
+                </div>
+
+                <!-- Ngày 3 -->
+                <div class="timeline-item">
+                    <h4>Ngày 3: ĐÀ LẠT - TP.HCM</h4>
+                    <p class="text-muted">07:00 - 17:00</p>
+                    <ul>
+                        <li>07:00: Ăn sáng, trả phòng</li>
+                        <li>08:30: Tham quan và mua sắm:
+                            <ul>
+                                <li>Chợ Đà Lạt</li>
+                                <li>Làng hoa Vạn Thành</li>
+                                <li>Vườn dâu tây</li>
+                            </ul>
+                        </li>
+                        <li>11:30: Ăn trưa</li>
+                        <li>13:00: Khởi hành về TP.HCM</li>
+                        <li>17:00: Về đến TP.HCM, kết thúc chương trình</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodations -->
+    <section class="py-5 accommodations">
+        <div class="container">
+            <h2 class="text-center mb-5">Khách Sạn & Tiện Nghi</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card highlight-card">
+                        <img src="https://images.unsplash.com/photo-1455587734955-081b22074882?ixlib=rb-4.0.3" class="card-img-top" alt="Khách sạn">
+                        <div class="card-body">
+                            <h5 class="card-title">Swiss-Belresort Đà Lạt</h5>
+                            <p class="card-text">Khách sạn 4 sao với view núi tuyệt đẹp, không gian sang trọng.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-wifi me-2"></i>Wifi miễn phí</li>
+                                <li><i class="fas fa-swimming-pool me-2"></i>Hồ bơi trong nhà</li>
+                                <li><i class="fas fa-spa me-2"></i>Spa & Massage</li>
+                                <li><i class="fas fa-utensils me-2"></i>Nhà hàng buffet</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card highlight-card">
+                        <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?ixlib=rb-4.0.3" class="card-img-top" alt="Phòng Suite">
+                        <div class="card-body">
+                            <h5 class="card-title">Phòng Superior Mountain View</h5>
+                            <p class="card-text">Phòng rộng 35m², view núi, thiết kế hiện đại.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-bed me-2"></i>Giường Queen size</li>
+                                <li><i class="fas fa-tv me-2"></i>Smart TV 50"</li>
+                                <li><i class="fas fa-coffee me-2"></i>Mini bar</li>
+                                <li><i class="fas fa-wind me-2"></i>Ban công riêng</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities -->
+    <section class="py-5 bg-light activities">
+        <div class="container">
+            <h2 class="text-center mb-5">Hoạt Động Trải Nghiệm</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card highlight-card">
+                        <img src="https://static.vinwonders.com/production/vuon-hoa-thanh-pho-da-lat-10.jpg" class="card-img-top" alt="Vườn hoa">
+                        <div class="card-body">
+                            <h5 class="card-title">Tham Quan Vườn Hoa</h5>
+                            <p class="card-text">Khám phá các loại hoa đặc trưng của Đà Lạt tại vườn hoa thành phố.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card highlight-card">
+                        <img src="https://simg.zalopay.com.vn/zlp-website/assets/cafe_da_lat_1_b24ce90d3e.jpg" class="card-img-top" alt="Cà phê">
+                        <div class="card-body">
+                            <h5 class="card-title">Tour Cà Phê</h5>
+                            <p class="card-text">Thưởng thức cà phê Đà Lạt tại các quán có view đẹp nhất thành phố.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card highlight-card">
+                        <img src="https://merperledalat.vn/wp-content/uploads/2025/06/doi-robin-3-scaled.png" class="card-img-top" alt="Đi bộ">
+                        <div class="card-body">
+                            <h5 class="card-title">Trekking Đồi Robin</h5>
+                            <p class="card-text">Chinh phục đồi Robin và ngắm cảnh thành phố từ trên cao.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Travel System</h5>
+                    <p>Đơn vị lữ hành hàng đầu Việt Nam</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liên Hệ</h5>
+                    <p>Email: info@travel.com<br>
+                    Hotline: 0123.456.789</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Theo Dõi</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 Travel System. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

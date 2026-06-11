@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Tour Du Lịch Hạ Long</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://halongbay.com.vn/Data/images/Tin%20n%C4%83m%202024/3_%20k%E1%BB%B3%20quan.png">
+    <style>
+        .tour-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                url('https://minio.halongbay.com.vn/halongbay/images/17593669601730084796hontrongmaibanner.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline-item {
+            padding: 20px;
+            border-left: 2px solid #007bff;
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 28px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #007bff;
+        }
+
+        .highlight-card {
+            transition: transform 0.3s;
+        }
+
+        .highlight-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-plane-departure"></i> Travel System
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#tours">Tours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#schedule">Lịch trình</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#booking">Đặt tour</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Tour Header -->
+    <header class="tour-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h1 class="display-4">Du Lịch Vịnh Hạ Long</h1>
+                    <p class="lead">Khám phá kỳ quan thiên nhiên thế giới trong 3 ngày 2 đêm</p>
+                    <div class="d-flex gap-3">
+                        <div><i class="fas fa-clock"></i> 3 ngày 2 đêm</div>
+                        <div><i class="fas fa-users"></i> Tối đa 16 người/đoàn</div>
+                        <div><i class="fas fa-star text-warning"></i> 4.9/5 (150 đánh giá)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Tour Overview -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h2 class="mb-4">Tổng Quan Tour</h2>
+                    <p class="lead">Tour du lịch Vịnh Hạ Long 3 ngày 2 đêm sẽ đưa quý khách khám phá vẻ đẹp của di sản
+                        thiên nhiên thế giới với những hang động kỳ vĩ và hệ sinh thái đa dạng.</p>
+
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <h5><i class="fas fa-check-circle text-success"></i> Điểm nổi bật</h5>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check me-2"></i>Du thuyền 5 sao</li>
+                                <li><i class="fas fa-check me-2"></i>Hang Sửng Sốt</li>
+                                <li><i class="fas fa-check me-2"></i>Làng chài Cửa Vạn</li>
+                                <li><i class="fas fa-check me-2"></i>Đảo Ti Tốp</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5><i class="fas fa-info-circle text-primary"></i> Thông tin chung</h5>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-ship me-2"></i>Du thuyền 5 sao</li>
+                                <li><i class="fas fa-utensils me-2"></i>Ăn uống theo chương trình</li>
+                                <li><i class="fas fa-bus me-2"></i>Xe đưa đón riêng</li>
+                                <li><i class="fas fa-user-tie me-2"></i>HDV chuyên nghiệp</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 class="card-title">4,500,000 VND</h3>
+                            <p class="text-muted"><del>5,500,000 VND</del> <span class="badge bg-danger">Giảm 18%</span>
+                            </p>
+                            <hr>
+                            <div class="d-grid">
+                                <a href="#booking" class="btn btn-primary btn-lg mb-3">Đặt Tour Ngay</a>
+                            </div>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-calendar-check me-2"></i>Khởi hành: Thứ 3, 5, 7</li>
+                                <li><i class="fas fa-user-friends me-2"></i>Số chỗ còn: 6</li>
+                                <li><i class="fas fa-phone me-2"></i>Hotline: 0123.456.789</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="py-5 bg-light" id="schedule">
+        <div class="container">
+            <h2 class="text-center mb-5">Lịch Trình Chi Tiết</h2>
+            <div class="timeline">
+                <!-- Ngày 1 -->
+                <div class="timeline-item">
+                    <h4>Ngày 1: HÀ NỘI - HẠ LONG</h4>
+                    <p class="text-muted">08:00 - 21:00</p>
+                    <ul>
+                        <li>08:00: Đón khách tại Hà Nội</li>
+                        <li>11:30: Đến cảng Hạ Long
+                            <ul>
+                                <li>Làm thủ tục lên du thuyền</li>
+                                <li>Nhận phòng, ăn trưa trên tàu</li>
+                            </ul>
+                        </li>
+                        <li>14:00: Khám phá Vịnh Hạ Long
+                            <ul>
+                                <li>Tham quan hang Sửng Sốt</li>
+                                <li>Chèo thuyền kayak</li>
+                                <li>Tắm biển tại bãi Tí Tốp</li>
+                            </ul>
+                        </li>
+                        <li>18:00: Hoạt động trên du thuyền
+                            <ul>
+                                <li>Học nấu ăn truyền thống</li>
+                                <li>Ăn tối</li>
+                                <li>Câu mực đêm</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Ngày 2 -->
+                <div class="timeline-item">
+                    <h4>Ngày 2: KHÁM PHÁ VỊNH HẠ LONG</h4>
+                    <p class="text-muted">06:00 - 21:00</p>
+                    <ul>
+                        <li>06:00: Tập Tai Chi trên boong tàu</li>
+                        <li>07:00: Ăn sáng</li>
+                        <li>08:30: Khám phá vùng biển
+                            <ul>
+                                <li>Thăm làng chài Cửa Vạn</li>
+                                <li>Trải nghiệm đánh bắt cá truyền thống</li>
+                                <li>Tham quan hang Luồn</li>
+                            </ul>
+                        </li>
+                        <li>12:00: Ăn trưa trên tàu</li>
+                        <li>14:00: Hoạt động chiều
+                            <ul>
+                                <li>Leo núi đảo Titop</li>
+                                <li>Tắm biển</li>
+                                <li>Ngắm hoàng hôn trên vịnh</li>
+                            </ul>
+                        </li>
+                        <li>19:00: BBQ hải sản trên tàu</li>
+                    </ul>
+                </div>
+
+                <!-- Ngày 3 -->
+                <div class="timeline-item">
+                    <h4>Ngày 3: HẠ LONG - HÀ NỘI</h4>
+                    <p class="text-muted">06:00 - 17:00</p>
+                    <ul>
+                        <li>06:00: Ngắm bình minh và tập Tai Chi</li>
+                        <li>07:00: Ăn sáng nhẹ</li>
+                        <li>08:00: Thăm hang Soi Sim</li>
+                        <li>09:30: Trả phòng</li>
+                        <li>10:30: Ăn trưa trên tàu</li>
+                        <li>11:30: Về cảng Hạ Long</li>
+                        <li>12:30: Khởi hành về Hà Nội</li>
+                        <li>17:00: Về đến Hà Nội, kết thúc chương trình</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodations -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Du Thuyền & Tiện Nghi</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card highlight-card">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3"
+                            class="card-img-top" alt="Du thuyền">
+                        <div class="card-body">
+                            <h5 class="card-title">Paradise Elegance Cruise</h5>
+                            <p class="card-text">Du thuyền 5 sao với 31 phòng sang trọng, nhà hàng và quầy bar.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-wifi me-2"></i>Wifi miễn phí</li>
+                                <li><i class="fas fa-cocktail me-2"></i>Quầy bar trên boong</li>
+                                <li><i class="fas fa-spa me-2"></i>Spa & Massage</li>
+                                <li><i class="fas fa-utensils me-2"></i>Nhà hàng sang trọng</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card highlight-card">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3"
+                            class="card-img-top" alt="Phòng Suite">
+                        <div class="card-body">
+                            <h5 class="card-title">Phòng Deluxe Ocean View</h5>
+                            <p class="card-text">Phòng rộng 25m², ban công riêng, view vịnh tuyệt đẹp.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-bed me-2"></i>Giường King size</li>
+                                <li><i class="fas fa-tv me-2"></i>TV màn hình phẳng</li>
+                                <li><i class="fas fa-wind me-2"></i>Ban công riêng</li>
+                                <li><i class="fas fa-bath me-2"></i>Phòng tắm sang trọng</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Hoạt Động Trải Nghiệm</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card highlight-card">
+                        <img src="https://vcdn1-dulich.vnecdn.net/2024/11/21/z6054476171792-4dd18ad3a60ed88-7532-3425-1732164461.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=0CzT5L3vOx1QQCcdcAqovw"
+                            class="card-img-top" alt="Kayaking">
+                        <div class="card-body">
+                            <h5 class="card-title">Chèo Thuyền Kayak</h5>
+                            <p class="card-text">Khám phá những góc nhỏ của vịnh bằng thuyền kayak.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card highlight-card">
+                        <img src="https://vnn-imgs-f.vgcloud.vn/2018/10/17/11/6-hang-dong-dep-than-tien-o-ha-long-4.jpg?width=0&s=0u0nCIlnAyIjSoZEwADzrg"
+                            class="card-img-top" alt="Hang động">
+                        <div class="card-body">
+                            <h5 class="card-title">Thăm Hang Động</h5>
+                            <p class="card-text">Khám phá các hang động với những nhũ đá độc đáo.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card highlight-card">
+                        <img src=" https://statics.vinpearl.com/lang-chai-ha-long-3_1631008081.jpg"
+                            class="card-img-top" alt="Làng chài">
+                        <div class="card-body">
+                            <h5 class="card-title">Thăm Làng Chài</h5>
+                            <p class="card-text">Tìm hiểu cuộc sống của ngư dân trên vịnh Hạ Long.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Travel System</h5>
+                    <p>Đơn vị lữ hành hàng đầu Việt Nam</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liên Hệ</h5>
+                    <p>Email: info@travel.com<br>
+                        Hotline: 0123.456.789</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Theo Dõi</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 Travel System. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

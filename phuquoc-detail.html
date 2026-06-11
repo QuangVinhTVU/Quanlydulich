@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi Tiết Tour Du Lịch Phú Quốc</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .tour-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+                        url('https://bizweb.dktcdn.net/thumb/1024x1024/100/342/038/products/tour-3-dao-phu-quoc-1-1-cc82ec18-6dc5-4101-ba5f-58b852aa2665.jpg?v=1722831490737');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+            width: 100%;
+        }
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+        .timeline-item {
+            padding: 20px;
+            border-left: 2px solid #007bff;
+            position: relative;
+            margin-bottom: 20px;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 28px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #007bff;
+        }
+        .highlight-card {
+            transition: transform 0.3s;
+        }
+        .highlight-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-plane-departure"></i> Travel System
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#tours">Tours</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#schedule">Lịch trình</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#booking">Đặt tour</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Tour Header -->
+    <header class="tour-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h1 class="display-4">Du Lịch Phú Quốc</h1>
+                    <p class="lead">Khám phá thiên đường đảo ngọc trong 4 ngày 3 đêm</p>
+                    <div class="d-flex gap-3">
+                        <div><i class="fas fa-clock"></i> 4 ngày 3 đêm</div>
+                        <div><i class="fas fa-users"></i> Tối đa 20 người/đoàn</div>
+                        <div><i class="fas fa-star text-warning"></i> 4.8/5 (120 đánh giá)</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Tour Overview -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <h2 class="mb-4">Tổng Quan Tour</h2>
+                    <p class="lead">Tour du lịch Phú Quốc 4 ngày 3 đêm sẽ đưa quý khách khám phá vẻ đẹp của đảo ngọc với những bãi biển trong xanh, những điểm tham quan độc đáo và ẩm thực phong phú.</p>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <h5><i class="fas fa-check-circle text-success"></i> Điểm nổi bật</h5>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check me-2"></i>Tắm biển tại Bãi Sao</li>
+                                <li><i class="fas fa-check me-2"></i>Khám phá Vinpearl Land</li>
+                                <li><i class="fas fa-check me-2"></i>Tour câu cá đêm</li>
+                                <li><i class="fas fa-check me-2"></i>Thăm làng chài cổ</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5><i class="fas fa-info-circle text-primary"></i> Thông tin chung</h5>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-hotel me-2"></i>Khách sạn 4 sao</li>
+                                <li><i class="fas fa-utensils me-2"></i>Ăn uống theo chương trình</li>
+                                <li><i class="fas fa-bus me-2"></i>Xe đưa đón riêng</li>
+                                <li><i class="fas fa-user-tie me-2"></i>HDV chuyên nghiệp</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 class="card-title">5,000,000 VND</h3>
+                            <p class="text-muted"><del>6,500,000 VND</del> <span class="badge bg-danger">Giảm 23%</span></p>
+                            <hr>
+                            <div class="d-grid">
+                                <a href="#booking" class="btn btn-primary btn-lg mb-3">Đặt Tour Ngay</a>
+                            </div>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-calendar-check me-2"></i>Khởi hành: Hàng ngày</li>
+                                <li><i class="fas fa-user-friends me-2"></i>Số chỗ còn: 12</li>
+                                <li><i class="fas fa-phone me-2"></i>Hotline: 0123.456.789</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="py-5 bg-light" id="schedule">
+        <div class="container">
+            <h2 class="text-center mb-5">Lịch Trình Chi Tiết</h2>
+            <div class="timeline">
+                <!-- Ngày 1 -->
+                <div class="timeline-item">
+                    <h4>Ngày 1: TP.HCM - PHÚ QUỐC - VINPEARL LAND</h4>
+                    <p class="text-muted">07:00 - 21:00</p>
+                    <ul>
+                        <li>07:00: Tập trung tại sân bay Tân Sơn Nhất</li>
+                        <li>09:00: Khởi hành đi Phú Quốc</li>
+                        <li>10:30: Đến Phú Quốc, nhận phòng khách sạn</li>
+                        <li>12:00: Ăn trưa tại nhà hàng địa phương</li>
+                        <li>14:00: Khám phá Vinpearl Land
+                            <ul>
+                                <li>Trải nghiệm các trò chơi cảm giác mạnh</li>
+                                <li>Thủy cung lớn nhất Việt Nam</li>
+                                <li>Show diễn nhạc nước</li>
+                            </ul>
+                        </li>
+                        <li>19:00: Ăn tối tại nhà hàng</li>
+                        <li>21:00: Tự do khám phá phố đêm</li>
+                    </ul>
+                </div>
+
+                <!-- Ngày 2 -->
+                <div class="timeline-item">
+                    <h4>Ngày 2: KHÁM PHÁ NAM ĐẢO</h4>
+                    <p class="text-muted">08:00 - 21:00</p>
+                    <ul>
+                        <li>08:00: Ăn sáng tại khách sạn</li>
+                        <li>09:00: Tham quan Nam Đảo
+                            <ul>
+                                <li>Nhà tù Phú Quốc - Di tích lịch sử</li>
+                                <li>Bãi Sao với cát trắng mịn</li>
+                                <li>Làng chài Hàm Ninh</li>
+                            </ul>
+                        </li>
+                        <li>12:00: Ăn trưa hải sản</li>
+                        <li>14:00: Tắm biển tại Bãi Sao</li>
+                        <li>16:00: Trải nghiệm các môn thể thao biển</li>
+                        <li>19:00: Tour câu mực đêm</li>
+                    </ul>
+                </div>
+
+                <!-- Ngày 3 -->
+                <div class="timeline-item">
+                    <h4>Ngày 3: KHÁM PHÁ ĐẢO HOANG SƠ</h4>
+                    <p class="text-muted">08:00 - 20:00</p>
+                    <ul>
+                        <li>08:00: Ăn sáng tại khách sạn</li>
+                        <li>09:00: Tour 4 đảo
+                            <ul>
+                                <li>Hòn Móng Tay</li>
+                                <li>Hòn Gầm Ghì</li>
+                                <li>Hòn Mây Rút</li>
+                                <li>Hòn Thơm</li>
+                            </ul>
+                        </li>
+                        <li>12:00: Ăn trưa trên đảo</li>
+                        <li>13:30: Lặn ngắm san hô</li>
+                        <li>15:00: Trải nghiệm cáp treo Hòn Thơm</li>
+                        <li>19:00: Ăn tối và thưởng thức chương trình biểu diễn</li>
+                    </ul>
+                </div>
+
+                <!-- Ngày 4 -->
+                <div class="timeline-item">
+                    <h4>Ngày 4: PHÚ QUỐC - TP.HCM</h4>
+                    <p class="text-muted">08:00 - 17:00</p>
+                    <ul>
+                        <li>08:00: Ăn sáng tại khách sạn</li>
+                        <li>09:00: Tham quan và mua sắm
+                            <ul>
+                                <li>Cơ sở sản xuất nước mắm</li>
+                                <li>Vườn tiêu Phú Quốc</li>
+                                <li>Cơ sở chế biến đặc sản</li>
+                            </ul>
+                        </li>
+                        <li>12:00: Ăn trưa</li>
+                        <li>14:00: Ra sân bay Phú Quốc</li>
+                        <li>17:00: Về đến TP.HCM, kết thúc chương trình</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accommodations -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Khách Sạn & Tiện Nghi</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card highlight-card">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3" class="card-img-top" alt="Khách sạn">
+                        <div class="card-body">
+                            <h5 class="card-title">Vinpearl Resort & Spa Phú Quốc</h5>
+                            <p class="card-text">Khách sạn 5 sao với đầy đủ tiện nghi cao cấp, view biển tuyệt đẹp.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-wifi me-2"></i>Wifi miễn phí</li>
+                                <li><i class="fas fa-swimming-pool me-2"></i>Hồ bơi vô cực</li>
+                                <li><i class="fas fa-spa me-2"></i>Spa & Massage</li>
+                                <li><i class="fas fa-utensils me-2"></i>Nhà hàng 24/7</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card highlight-card">
+                        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3" class="card-img-top" alt="Phòng Suite">
+                        <div class="card-body">
+                            <h5 class="card-title">Phòng Deluxe Ocean View</h5>
+                            <p class="card-text">Phòng rộng 45m², view biển, ban công riêng.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-bed me-2"></i>Giường King size</li>
+                                <li><i class="fas fa-tv me-2"></i>Smart TV 55"</li>
+                                <li><i class="fas fa-coffee me-2"></i>Mini bar</li>
+                                <li><i class="fas fa-bath me-2"></i>Bồn tắm sang trọng</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Hoạt Động Giải Trí</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card highlight-card">
+                        <img src="https://static.vinwonders.com/2022/04/cau-ca-phu-quoc-1.jpg" class="card-img-top" alt="Lặn biển">
+                        <div class="card-body">
+                            <h5 class="card-title">Lặn Ngắm San Hô</h5>
+                            <p class="card-text">Khám phá thế giới đại dương với các rạn san hô đầy màu sắc.</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-4">
+                    <div class="card highlight-card">
+                        <img src="https://static.vinwonders.com/2022/03/cau-muc-dem-phu-quoc-6.png" class="card-img-top" alt="Câu cá">
+                        <div class="card-body">
+                            <h5 class="card-title">Câu Cá Đêm</h5>
+                            <p class="card-text">Trải nghiệm câu mực đêm theo phương pháp truyền thống.</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-md-4">
+                    <div class="card highlight-card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzL0T37oDtM9fAZSIgHfjIgN-3u1EZDV2rVg&s" class="card-img-top" alt="Spa">
+                        <div class="card-body">
+                            <h5 class="card-title">Spa & Massage</h5>
+                            <p class="card-text">Thư giãn với các liệu trình spa cao cấp.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Travel System</h5>
+                    <p>Đơn vị lữ hành hàng đầu Việt Nam</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Liên Hệ</h5>
+                    <p>Email: info@travel.com<br>
+                    Hotline: 0123.456.789</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Theo Dõi</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 Travel System. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
